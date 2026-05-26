@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+apscheduler
+akshare
+baostock
+httpx
+pandas
+anthropic
+loguru
+python-dotenv
